@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bastien Labeste | Portfolio</title>
+  <meta name="description" content="Portfolio of Bastien Labeste, engineering student at ENSEEIHT and apprentice at oXya, designed like a PlayStation 5 home screen.">
+  <meta name="author" content="Bastien Labeste">
+  <meta name="theme-color" content="#050a1f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bastien Labeste | Portfolio">
+  <meta property="og:description" content="Portfolio of Bastien Labeste, engineering student at ENSEEIHT and apprentice at oXya, designed like a PlayStation 5 home screen.">
+  <link rel="icon" href="assets/img/ui/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/ui/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body class="console-page" data-console="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="console-bg" aria-hidden="true">
+    <picture>
+      <source media="(max-width: 760px), (max-width: 1100px) and (orientation: portrait)" srcset="assets/img/ui/ps5-wave-1200.webp">
+      <img class="console-bg__wave" src="assets/img/ui/ps5-wave-2400.webp" alt="" width="2400" height="1356">
+    </picture>
+    <div class="scene theme-passions" data-scene="passions"><img src="assets/img/tiles/passions.webp" alt="" width="1920" height="1200" style="--fx:55%" loading="lazy"></div>
+    <div class="scene theme-civic" data-scene="civic"><img src="assets/img/tiles/civic.webp" alt="" width="1920" height="1200" style="--fx:50%" loading="lazy"></div>
+    <div class="scene theme-profile scene--mobile-art" data-scene="profile"><picture><source media="(max-width: 760px), (max-width: 1100px) and (orientation: portrait)" srcset="assets/img/tiles/profile-mobile.webp"><img src="assets/img/tiles/profile.webp" alt="" width="1920" height="1200" style="--fx:70%"></picture></div>
+    <div class="scene theme-career-path" data-scene="career-path"><img src="assets/img/tiles/career-path.webp" alt="" width="1920" height="1200" style="--fx:47%" loading="lazy"></div>
+    <div class="scene theme-career-plan" data-scene="career-plan"><img src="assets/img/tiles/career-plan.webp" alt="" width="1920" height="1200" style="--fx:70%" loading="lazy"></div>
+    <div class="scene theme-mobility" data-scene="mobility"><img src="assets/img/tiles/mobility.webp" alt="" width="1920" height="1200" style="--fx:64%" loading="lazy"></div>
+    <div class="console-bg__shade"></div>
+    <div class="shapes"></div>
+  </div>
+
+  <div class="console">
+    <header class="console-bar">
+      <nav class="console-tabs" aria-label="Main">
+        <a href="home.html" aria-current="page">Home</a>
+        <a href="projects.html">Projects</a>
+      </nav>
+      <div class="console-status">
+        <a class="status-btn status-btn--oxya" href="https://www.oxya.com/fr/" target="_blank" rel="noopener" aria-label="oXya website (new tab)"><img src="assets/img/ui/oxya-logo.webp" alt="" width="40" height="40"></a>
+        <div class="menu-wrap">
+          <button class="status-btn" type="button" data-menu aria-controls="cv-menu" aria-expanded="false" aria-haspopup="true" aria-label="Download my CV">CV</button>
+          <ul class="menu" id="cv-menu" role="list" hidden>
+            <li><a href="assets/docs/cv-bastien-labeste-fr.pdf"><img src="assets/img/ui/flag-fr.webp" alt="" width="26" height="26">CV in French</a></li>
+            <li><a href="assets/docs/resume-bastien-labeste-en.pdf"><img src="assets/img/ui/flag-en.webp" alt="" width="26" height="26">Résumé in English</a></li>
+          </ul>
+        </div>
+        <a class="status-btn" href="https://www.linkedin.com/in/bastienlabeste" target="_blank" rel="noopener" aria-label="LinkedIn profile (new tab)"><img src="assets/img/ui/linkedin.webp" alt="" width="48" height="48"></a>
+        <a class="status-btn status-btn--avatar" href="intro.html" aria-label="Player card: who is Bastien Labeste?"><img src="assets/img/ui/avatar.webp" alt="" width="54" height="54"></a>
+        <time class="clock">--:--</time>
+      </div>
+    </header>
+
+    <main class="console-main" id="main" tabindex="-1">
+      <h1 class="sr-only">Bastien Labeste, portfolio home</h1>
+      <section class="shelf" aria-label="Sections">
+        <ul class="shelf__track" role="tablist" aria-label="Sections">
+          <li class="shelf__item" role="presentation" data-id="passions"
+              data-title="Dive into my world" data-desc="Music, video games, films, webtoons and sports: what I do when I log off." data-href="passions.html"
+              data-cover="assets/img/covers/passions.webp" data-version="Version 2.0" data-more='[{&quot;label&quot;: &quot;My music on Spotify&quot;, &quot;href&quot;: &quot;https://open.spotify.com/playlist/7kuvJ8J6lbf3eDvanMoHnJ&quot;}, {&quot;label&quot;: &quot;Video games&quot;, &quot;href&quot;: &quot;passions/video-games.html&quot;}, {&quot;label&quot;: &quot;My films on Letterboxd&quot;, &quot;href&quot;: &quot;https://letterboxd.com/Bastien___/&quot;}, {&quot;label&quot;: &quot;Webtoons&quot;, &quot;href&quot;: &quot;passions/webtoons.html&quot;}, {&quot;label&quot;: &quot;Sports&quot;, &quot;href&quot;: &quot;passions/sport.html&quot;}]'>
+            <button class="game-tile" type="button" role="tab" id="tile-passions" aria-selected="false" aria-controls="game-info" aria-label="Passions &amp; Interests" tabindex="-1"><img src="assets/img/tiles/passions-tile.webp" alt="" width="220" height="220" draggable="false"><span class="game-tile__title" aria-hidden="true">Passions</span></button>
+            <p class="game-name" aria-hidden="true">Passions &amp; Interests</p>
+          </li>
+          <li class="shelf__item" role="presentation" data-id="civic"
+              data-title="Make an impact" data-desc="Why social responsibility matters to an engineer, and the actions I took part in." data-href="civic-engagement.html"
+              data-cover="assets/img/covers/civic.webp" data-version="Version 2.0" data-more='[]'>
+            <button class="game-tile" type="button" role="tab" id="tile-civic" aria-selected="false" aria-controls="game-info" aria-label="Civic Engagement" tabindex="-1"><img src="assets/img/tiles/civic-tile.webp" alt="" width="220" height="220" draggable="false"><span class="game-tile__title" aria-hidden="true">Civic</span></button>
+            <p class="game-name" aria-hidden="true">Civic Engagement</p>
+          </li>
+          <li class="shelf__item" role="presentation" data-id="profile" data-default
+              data-title="Know me better" data-desc="Who I am in a few lines: engineering student at ENSEEIHT and apprentice at oXya." data-href="profile.html"
+              data-cover="assets/img/covers/profile.webp" data-version="Version 2.0" data-more='[{&quot;label&quot;: &quot;Elevator speech&quot;, &quot;href&quot;: &quot;projects/elevator-speech.html&quot;}, {&quot;label&quot;: &quot;CV in French (PDF)&quot;, &quot;href&quot;: &quot;assets/docs/cv-bastien-labeste-fr.pdf&quot;}, {&quot;label&quot;: &quot;Résumé in English (PDF)&quot;, &quot;href&quot;: &quot;assets/docs/resume-bastien-labeste-en.pdf&quot;}]'>
+            <button class="game-tile" type="button" role="tab" id="tile-profile" aria-selected="false" aria-controls="game-info" aria-label="Profile" tabindex="-1"><img src="assets/img/tiles/profile-tile.webp" alt="" width="220" height="220" draggable="false"><span class="game-tile__title" aria-hidden="true">Profile</span></button>
+            <p class="game-name" aria-hidden="true">Profile</p>
+          </li>
+          <li class="shelf__item" role="presentation" data-id="career-path"
+              data-title="Follow my journey" data-desc="From a middle-school internship at Amadeus to engineering school, with an apprenticeship at oXya." data-href="career-path.html"
+              data-cover="assets/img/covers/career-path.webp" data-version="Version 2.0" data-more='[{&quot;label&quot;: &quot;Apprenticeship at oXya&quot;, &quot;href&quot;: &quot;career-path.html#oxya&quot;}, {&quot;label&quot;: &quot;ENSEEIHT&quot;, &quot;href&quot;: &quot;career-path.html#enseeiht&quot;}]'>
+            <button class="game-tile" type="button" role="tab" id="tile-career-path" aria-selected="false" aria-controls="game-info" aria-label="Career Path" tabindex="-1"><img src="assets/img/tiles/career-path-tile.webp" alt="" width="220" height="220" draggable="false"><span class="game-tile__title" aria-hidden="true">Career path</span></button>
+            <p class="game-name" aria-hidden="true">Career Path</p>
+          </li>
+          <li class="shelf__item" role="presentation" data-id="career-plan"
+              data-title="Plan the next level" data-desc="oXya in figures and the three career paths I am preparing for, from my CAM presentation." data-href="career-plan.html"
+              data-cover="assets/img/covers/career-plan.webp" data-version="New section" data-more='[{&quot;label&quot;: &quot;Plans A, B and C&quot;, &quot;href&quot;: &quot;career-plan.html#paths&quot;}, {&quot;label&quot;: &quot;Download the slides (PDF)&quot;, &quot;href&quot;: &quot;assets/docs/career-evolution-plan-oxya.pdf&quot;}]'>
+            <button class="game-tile" type="button" role="tab" id="tile-career-plan" aria-selected="false" aria-controls="game-info" aria-label="Career Evolution Plan" tabindex="-1"><span class="tile-badge">New</span><img src="assets/img/tiles/career-plan-tile.webp" alt="" width="220" height="220" draggable="false"><span class="game-tile__title" aria-hidden="true">Career plan</span></button>
+            <p class="game-name" aria-hidden="true">Career Evolution Plan</p>
+          </li>
+          <li class="shelf__item" role="presentation" data-id="mobility"
+              data-title="Explore the world" data-desc="Six months abroad from fall 2027: Germany, Taiwan or the Netherlands." data-href="mobility.html"
+              data-cover="assets/img/covers/mobility.webp" data-version="Version 2.0" data-more='[{&quot;label&quot;: &quot;Motivation letter (PDF)&quot;, &quot;href&quot;: &quot;assets/docs/motivation-letter-mobility.pdf&quot;}, {&quot;label&quot;: &quot;Intercultural reflection (PDF)&quot;, &quot;href&quot;: &quot;assets/docs/intercultural-reflection.pdf&quot;}]'>
+            <button class="game-tile" type="button" role="tab" id="tile-mobility" aria-selected="false" aria-controls="game-info" aria-label="International Mobility" tabindex="-1"><img src="assets/img/tiles/mobility-tile.webp" alt="" width="220" height="220" draggable="false"><span class="game-tile__title" aria-hidden="true">Mobility</span></button>
+            <p class="game-name" aria-hidden="true">International Mobility</p>
+          </li>
+        </ul>
+      </section>
+      <noscript><ul><li><a href="passions.html">Passions &amp; Interests</a></li><li><a href="civic-engagement.html">Civic Engagement</a></li><li><a href="profile.html">Profile</a></li><li><a href="career-path.html">Career Path</a></li><li><a href="career-plan.html">Career Evolution Plan</a></li><li><a href="mobility.html">International Mobility</a></li></ul></noscript>
+
+      <div class="console-foot">
+        <section class="game-info" id="game-info" role="tabpanel" aria-live="polite">
+          <h2 class="game-info__title">Know me better</h2>
+          <p class="game-info__desc">Who I am in a few lines: engineering student at ENSEEIHT and apprentice at oXya.</p>
+          <div class="game-info__actions">
+            <a class="btn btn--play" href="profile.html">Open</a>
+            <div class="menu-wrap">
+              <button class="btn-icon" type="button" data-menu data-more-toggle aria-controls="more-menu" aria-expanded="false" aria-haspopup="true" aria-label="More options"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5" cy="12" r="1.7" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.7" fill="currentColor" stroke="none"/><circle cx="19" cy="12" r="1.7" fill="currentColor" stroke="none"/></svg></button>
+              <ul class="menu menu--up" id="more-menu" role="list" hidden></ul>
+            </div>
+          </div>
+        </section>
+        <a class="game-cover" href="profile.html" tabindex="-1" aria-hidden="true">
+          <img src="assets/img/covers/profile.webp" alt="" width="800" height="500">
+          <span class="game-cover__badges"><span class="badge badge--outline">Full section</span><span class="badge" data-version>Version 2.0</span></span>
+          <span class="game-cover__hint">Open</span>
+        </a>
+      </div>
+    </main>
+  </div>
+  <script src="assets/js/console.js" defer></script>
+</body>
+</html>

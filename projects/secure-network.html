@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Design of a secure computer network | Bastien Labeste</title>
+  <meta name="description" content="A secure infrastructure for a multi-site organisation.">
+  <meta name="author" content="Bastien Labeste">
+  <meta name="theme-color" content="#050a1f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Design of a secure computer network | Bastien Labeste">
+  <meta property="og:description" content="A secure infrastructure for a multi-site organisation.">
+  <link rel="icon" href="../assets/img/ui/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/img/ui/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="page theme-cyber">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="topbar__back" href="../projects/cyber.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg><span>Networks &amp; Cybersecurity</span></a>
+    <p class="topbar__title" aria-hidden="true">Design of a secure computer network</p>
+    <div class="topbar__end">
+      <button class="topbar__menu" type="button" data-open-switcher aria-haspopup="dialog" aria-expanded="false" aria-controls="switcher"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.8"/></svg><span>Sections</span></button>
+    </div>
+  </header>
+  <dialog class="switcher" id="switcher" aria-labelledby="switcher-title">
+    <div class="switcher__head">
+      <h2 id="switcher-title">Go to a section</h2>
+      <button class="btn-icon" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    </div>
+    <nav aria-label="Sections">
+      <ul class="switcher__grid" role="list">
+        <li><a class="mini-tile" href="../home.html"><span class="mini-tile__home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 11 12 4l8.5 7M5.5 9.5V20h13V9.5"/></svg></span>Home</a></li>
+        <li><a class="mini-tile" href="../passions.html"><img src="../assets/img/tiles/passions-tile.webp" alt="" width="160" height="160" loading="lazy">Passions &amp; Interests</a></li>
+        <li><a class="mini-tile" href="../civic-engagement.html"><img src="../assets/img/tiles/civic-tile.webp" alt="" width="160" height="160" loading="lazy">Civic Engagement</a></li>
+        <li><a class="mini-tile" href="../profile.html"><img src="../assets/img/tiles/profile-tile.webp" alt="" width="160" height="160" loading="lazy">Profile</a></li>
+        <li><a class="mini-tile" href="../career-path.html"><img src="../assets/img/tiles/career-path-tile.webp" alt="" width="160" height="160" loading="lazy">Career Path</a></li>
+        <li><a class="mini-tile" href="../career-plan.html"><img src="../assets/img/tiles/career-plan-tile.webp" alt="" width="160" height="160" loading="lazy">Career Evolution Plan</a></li>
+        <li><a class="mini-tile" href="../mobility.html"><img src="../assets/img/tiles/mobility-tile.webp" alt="" width="160" height="160" loading="lazy">International Mobility</a></li>
+        <li><a class="mini-tile" href="../projects.html" aria-current="page"><img src="../assets/img/tiles/cyber-tile.webp" alt="" width="160" height="160" loading="lazy">Study projects</a></li>
+      </ul>
+    </nav>
+  </dialog>
+  <main id="main" tabindex="-1">
+    <section class="project-hero">
+      <div class="wrap">
+        <p class="project-hero__crumbs"><a href="../projects.html">Projects</a> / <a href="../projects/cyber.html">Networks &amp; Cybersecurity</a></p>
+        <h1>Design of a secure computer network</h1>
+      </div>
+    </section>
+    <section class="block block--tight" aria-label="About the project">
+      <div class="wrap project-layout">
+        <div class="prose">
+          <p>As part of SAE 33, we designed a network for a multi-site organisation, split into VLANs (employees, administration, telephony, Wi-Fi, management) with a matching IP addressing plan. We deployed DHCP, configured Spanning Tree against loops, HSRP for gateway high availability and OSPF for dynamic routing.</p>
+          <p>On the security side, a Cisco ASA firewall filtered inbound and outbound traffic, with an AnyConnect SSL VPN for remote access. We also enabled BPDU guard, DHCP snooping, ARP inspection and SSH on every critical device.</p>
+        </div>
+        <aside class="project-side" aria-label="Tools and context">
+          <div><h2>Tools</h2><ul class="chips" role="list"><li class="chip">Cisco Packet Tracer</li><li class="chip">GNS3</li><li class="chip">Wireshark</li><li class="chip">Cisco ASA 5505</li></ul></div>
+          <div><h2>Languages</h2><ul class="chips" role="list"><li class="chip chip--accent">TCL (Packet Tracer scripting)</li><li class="chip chip--accent">Cisco IOS CLI</li></ul></div>
+          <div><h2>Context</h2><p style="margin:0">SAE 33, IUT Nice Côte d’Azur</p></div>
+        </aside>
+      </div>
+    </section>
+    <section class="block block--tight" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="block__head"><h2 class="block__title" id="gallery-title">Deliverables</h2></div>
+        <ul class="gallery" role="list">
+          <li class="gallery__item gallery__item--wide"><a class="shot" href="../assets/img/projects/gallery/gns3plancomplet.webp" data-lightbox="gallery" data-caption="Complete network map">
+            <img src="../assets/img/projects/gallery/gns3plancomplet.webp" alt="" loading="lazy">
+            <span class="shot__caption">Complete network map<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg></span></a></li>
+          <li class="gallery__item"><a class="shot" href="../assets/docs/projects/secure-network-organisation.pdf">
+            <img src="../assets/img/projects/gallery/gns3orga.webp" alt="" loading="lazy">
+            <span class="shot__badge">PDF</span>
+            <span class="shot__caption">Project organisation<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span></a></li>
+          <li class="gallery__item"><a class="shot" href="../assets/docs/projects/secure-network-presentation.pdf">
+            <img src="../assets/img/projects/gallery/gns3pres.webp" alt="" loading="lazy">
+            <span class="shot__badge">PDF</span>
+            <span class="shot__caption">Project presentation<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span></a></li>
+        </ul>
+      </div>
+    </section>
+    <section class="block block--tight" aria-label="More projects">
+      <div class="wrap"><nav class="pager" aria-label="Other projects"><a class="btn" href="packet-tracer.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg>Network for a small business</a><a class="btn" href="pentest.html">Penetration test<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></a></nav></div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <p>&copy; <span data-year>2026</span> Bastien Labeste</p>
+      <nav aria-label="Contact and documents">
+        <ul role="list">
+          <li><a href="https://www.linkedin.com/in/bastienlabeste" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="../assets/docs/cv-bastien-labeste-fr.pdf">CV (French)</a></li>
+          <li><a href="../assets/docs/resume-bastien-labeste-en.pdf">Résumé (English)</a></li>
+          <li><a href="../credits.html">Credits</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+  <button class="btn-icon to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg></button>
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>

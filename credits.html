@@ -1,37 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Crédits</title>
-    <link rel="stylesheet" href="credits.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Credits | Bastien Labeste</title>
+  <meta name="description" content="Credits of the portfolio of Bastien Labeste.">
+  <meta name="author" content="Bastien Labeste">
+  <meta name="theme-color" content="#050a1f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Credits | Bastien Labeste">
+  <meta property="og:description" content="Credits of the portfolio of Bastien Labeste.">
+  <link rel="icon" href="assets/img/ui/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/ui/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/boot.css">
 </head>
-<body>
-    <div class="credits-container">
-        <div class="credits">
-            <h1>Credits</h1>
-            <p>Produced by : Bastien Labeste</p>
-            <p>Directed by : Bastien Labeste</p>
-            <p>Scenario : Bastien Labeste</p>
-            <p>Music : Bastien Labeste</p>
-            <p>Editing : Bastien Labeste</p>
-            <p>Special effects : Bastien Labeste</p>
-            <p>Thanks to : DALL-E</p>
-            <p>Inspired by : PlayStation 5</p>
-        </div>
+<body class="credits-page">
+  <main class="credits" id="main">
+    <div class="credits__roll">
+      <h1>Credits</h1>
+      <dl>
+        <dt>Produced by</dt><dd>Bastien Labeste</dd>
+        <dt>Directed by</dt><dd>Bastien Labeste</dd>
+        <dt>Scenario</dt><dd>Bastien Labeste</dd>
+        <dt>Music</dt><dd>Bastien Labeste</dd>
+        <dt>Editing</dt><dd>Bastien Labeste</dd>
+        <dt>Special effects</dt><dd>Bastien Labeste</dd>
+        <dt>Thanks to</dt><dd>DALL-E</dd>
+        <dt>Inspired by</dt><dd>PlayStation 5</dd>
+        <dt>Typeface</dt><dd>Barlow by Jeremy Tribby (SIL Open Font License)</dd>
+        <dt>Map data</dt><dd>Natural Earth</dd>
+      </dl>
     </div>
-    <div id="retour-btn-container">
-        <a href="welcome.html" id="retour-btn">Retour</a>
-    </div>
-    <script>
-        document.getElementById('menu-toggle').addEventListener('click', function() { 
-            var menu = document.getElementById('menu');
-            if (menu.style.display === 'block') {
-                menu.style.display = 'none';
-            } else {
-                menu.style.display = 'block';
-            }
-        });
-    </script>
+  </main>
+  <nav class="credits__nav" aria-label="Leave the credits">
+    <a class="btn" href="index.html">Back to start</a>
+    <a class="btn" href="home.html">Home</a>
+  </nav>
 </body>
 </html>

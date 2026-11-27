@@ -1,373 +1,54 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>"Home"</title>
-
-    <!--JS-->
-    <script src="https://kit.fontawesome.com/67284cce80.js"></script>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
-    <!--CSS-->
-    <link rel="stylesheet" href="./style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bastien Labeste | Press to start</title>
+  <meta name="description" content="Portfolio of Bastien Labeste, engineering student and apprentice at oXya. Press to start.">
+  <meta name="author" content="Bastien Labeste">
+  <meta name="theme-color" content="#050a1f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bastien Labeste | Press to start">
+  <meta property="og:description" content="Portfolio of Bastien Labeste, engineering student and apprentice at oXya. Press to start.">
+  <link rel="icon" href="assets/img/ui/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/ui/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/boot.css">
 </head>
-<body onload="startTime()">
- 
+<body class="boot-page">
+  <div class="motes" aria-hidden="true"></div>
+  <header><a class="btn btn--sm boot-skip" href="home.html">Skip intro</a></header>
 
-    <header>
-        <div class="left">
-            <a href="#" style="color:white;">Home</a>
-            <a href="Page2.html" style="font-weight: 100;">Portfolio</a>
-        </div>
-        <div class="right">
-            <a href="https://www.oxya.com/fr/"><img src="logo-single-oxya.png" style="height:70px; border-radius: 50px;" class="oxya_logo" alt="oxya logo"></a>
-            <div class="dropdown">
-                <a href="#">CV<i class="fa-solid fa-download"></i></a>
-                <div class="dropdown-content">
-                    <a href="CV - Bastien Labeste.pdf" download="CV - Bastien Labeste"><img src="fr.webp" style="height:40px; border-radius: 50px; margin-left: 0px;" alt="Français"></a>
-                    <a href="Resume - Bastien Labeste.pdf" download="Resume - Bastien Labeste"><img src="en.png" style="height:40px; border-radius: 50px; margin-left: 0px;" alt="Mail"></a>
-                </div>
-            </div>
-                <a href="http://www.linkedin.com/in/bastienlabeste" ><img src="linkedin-logo.png" style="height:50px; border-radius: 50px; " alt="LinkedIn"></a>
-                
-            
-            <a href="#"><img src="Avatar-photo.png" style="height:80px; border-radius: 50px;" alt="avatar"></a>
-            <div id="clock"></div>
-        </div>
-    </header>
-    <div id="particle-container"></div>
-    <div class="ps5_startup">
-        <div class="controller">
-          <div id="loading-animation" class="hidden">
-    <span class="triangle" data-animate="false"></span>
-    <span class="circle" data-animate="false"></span>
-    <span class="cross" data-animate="false"></span>
-    <span class="square" data-animate="false"></span>
-    </div>
-           
-        </div>
+  <main class="boot" id="main" data-boot>
+    <div class="press">
+      <h1 class="press__title">Press to start</h1>
+      <button class="press__button" type="button" aria-label="Start"><img src="assets/img/ui/ps-icon.webp" alt="" width="256" height="256"></button>
+      <p class="press__hint">Click, tap or press any key</p>
     </div>
 
-    <div id="carousel">
-
-        <div class="prevLeftSecond" id="passions">
-            <section>
-                <img src="passions-fond.png" id="2" alt="mes_passions_logo">
-                <span>Passions & Interests</span>
-            </section> 
-            <div class="game-info">
-                <div class="left">
-                    <img src="passions-fond.png" style="height:140px; border-radius: 50px; visibility: hidden;" alt="mes_passions_logo">
-                    <h1>Dive into my world</h1>
-                    <div class="button-left">
-                        <a href="Mes_passions.html">Open</a>
-                        <a href="#"><i class="fa-solid fa-ellipsis"></i></a>
-                    </div>
-                </div>
-                <div class="right">
-                    <a href="Mes_passions.html">
-                        <div class="cover">
-                            <span class="complet">Full section</span>
-                            <span class="update">Version 1.0</span>
-                            <div class="overlay">Preview</div>
-                        </div>
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <div class="prev" id="competences">
-            <section>
-                <img src="CSR Engagement.png" id="3" alt="mes_competences_logo">
-                <span>Civic Engagement</span>
-            </section>
-            <div class="game-info">
-                <div class="left">
-                    <img src="CSR Engagement.png" style="height:140px; border-radius: 50px; visibility: hidden;" alt="mes_competences_logo">
-                    <h1>Make an impact</h1>
-                    <div class="button-left">
-                        <a href="Civic-Engagement.html">Open</a>
-                        <a href="#"><i class="fa-solid fa-ellipsis"></i></a>
-                    </div>
-                </div>
-                <div class="right">
-                    <a href="Civic-Engagement.html">
-                        <div class="cover">
-                            <span class="complet">Full section</span>
-                            <span class="update">Version 1.0</span>
-                            <div class="overlay">Preview</div>
-                        </div>
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <div class="selected" id="qui-suis-je">
-            <section>
-                <img src="profile.png" id="4" alt="qui_suis_je_logo">
-                <span>Profile</span>
-            </section>
-            <div class="game-info">
-                <div class="left">
-                    <img src="profile.png" style="height:140px; border-radius: 50px; visibility: hidden;" alt="qui_suis_je_logo">
-                    <h1>Know me better</h1>
-                    <div class="button-left">
-                        <a href="Qui-suis-je.html">Open</a>
-                        <a href="#"><i class="fa-solid fa-ellipsis"></i></a>
-                    </div>
-                </div>
-                <div class="right">
-                    <a href="Qui-suis-je.html" style="height: 300px;width: 300px; object-fit: cover;">
-                        <div class="cover">
-                            <span class="complet">Full section</span>
-                            <span class="update">Version 1.0</span>
-                            <div class="overlay">Preview</div>
-                        </div>
-                    </a>
-                </div>
-            </div>
-        </div> 
-
-        <div class="next" id="experiences">
-            <section>
-                <img src="Career-path.png" id="5" alt="mes_experiences_logo">
-                <span>Career Path</span>
-            </section>
-            <div class="game-info">
-                <div class="left">
-                    <img src="Career-path.png" style="height:140px; border-radius: 50px; visibility: hidden;" alt="mes_experiences_logo">
-                    <h1>Follow my journey</h1>
-                    <div class="button-left">
-                        <a href="Career-Path.html">Open</a>
-                        <a href="#"><i class="fa-solid fa-ellipsis"></i></a>
-                    </div>
-                </div>
-                <div class="right">
-                    <a href="Career-Path.html" style="height: 300px;width: 300px; object-fit: cover;">
-                        <div class="cover">
-                            <span class="complet">Full section</span>
-                            <span class="update">Version 1.0</span>
-                            <div class="overlay">Preview</div>
-                        </div>
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <div class="nextRightSecond" id="parcours">
-            <section>
-                <img src="mobility.png" id="6" alt="mon_parcours_logo">
-                <span>International Mobility</span>
-            </section>
-            <div class="game-info">
-                <div class="left">
-                    <img src="mobility.png" style="height:140px; border-radius: 50px; visibility: hidden;" alt="mon_parcours_logo">
-                    <h1>Explore the world</h1>
-                    <div class="button-left">
-                        <a href="International-Mobility.html">Open</a>
-                        <a href="#"><i class="fa-solid fa-ellipsis"></i></a>
-                    </div>
-                </div>
-                <div class="right">
-                    <a href="International-Mobility.html">
-                        <div class="cover">
-                            <span class="complet">Full section</span>
-                            <span class="update">Version 1.0</span>
-                            <div class="overlay">Preview</div>
-                        </div>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <script>
-        let lastClickedElement = null;
-
-        function moveToSelected(element) {
-            if (element == "next") {
-                var selected = $(".selected").next();
-            } else if (element == "prev") {
-                var selected = $(".selected").prev();
-            } else {
-                var selected = element;
-            }
-
-            var next = $(selected).next();
-            var prev = $(selected).prev();
-            var prevSecond = $(prev).prev();
-            var nextSecond = $(next).next();
-
-            $(selected).removeClass().addClass("selected");
-            $(prev).removeClass().addClass("prev");
-            $(next).removeClass().addClass("next");
-            $(nextSecond).removeClass().addClass("nextRightSecond");
-            $(prevSecond).removeClass().addClass("prevLeftSecond");
-            $(nextSecond).nextAll().removeClass().addClass('hideRight');
-            $(prevSecond).prevAll().removeClass().addClass('hideLeft');
-        }
-
-        // Eventos teclado
-        $(document).keydown(function(e) {
-            switch(e.which) {
-                case 37: // left
-                    moveToSelected('prev');
-                    break;
-
-                case 39: // right
-                    moveToSelected('next');
-                    break;
-
-                default: return;
-            }
-            e.preventDefault();
-        });
-
-        $('#carousel > div').click(function() {
-            if ($(this).hasClass('selected')) {
-                if (lastClickedElement === this) {
-                    const id = $(this).attr('id');
-                    const pageMap = {
-                        'passions': 'Mes_passions.html',
-                        'competences': 'Civic-Engagement.html',
-                        'qui-suis-je': 'Qui-suis-je.html',
-                        'experiences': 'Career-Path.html',
-                        'parcours': 'International-Mobility.html'
-                    };
-                    if (id && pageMap[id]) {
-                        window.location.href = pageMap[id];
-                    }
-                } else {
-                    lastClickedElement = this;
-                }
-            } else {
-                moveToSelected($(this));
-                lastClickedElement = this;
-            }
-        });
-
-        $('#prev').click(function() {
-            moveToSelected('prev');
-        });
-
-        $('#next').click(function() {
-            moveToSelected('next');
-        });
-
-        // Set background image change
-        for (let i = 1; i <= 6; i++) {
-            $(`#${i}`).on('click', function() {
-                $('body').css('background-image', 'url(fond-play.webp)');
-            });
-        }
-
-        // Dropdown visibility management
-        document.querySelector('.dropdown').onmouseleave = function() {
-            setTimeout(function() {
-                document.querySelector('.dropdown-content').style.display = 'none';
-            }, 3000); // Définir le délai ici
-        };
-
-        document.querySelector('.dropdown').onmouseenter = function() {
-            document.querySelector('.dropdown-content').style.display = 'block';
-        };
-
-        // Clock function
-        function startTime() {
-            const today = new Date();
-            let h = today.getHours();
-            let m = today.getMinutes();
-            m = checkTime(m);
-            document.getElementById('clock').innerHTML =  h + ":" + m;
-            setTimeout(startTime, 1000);
-        }
-
-        function checkTime(i) {
-            if (i < 10) {i = "0" + i};
-            return i;
-        }
-    </script>
-    <script>
-        const particleContainer = document.getElementById('particle-container');
-
-        // Formes possibles
-        const shapes = ['○', '×', '□', '△'];
-
-        // Fonction pour générer une particule
-        function createParticle() {
-            let particle = document.createElement('div');
-            particle.classList.add('particle');
-            
-            // Sélection aléatoire d'une forme
-            let shape = shapes[Math.floor(Math.random() * shapes.length)];
-            particle.textContent = shape;
-
-            // Taille, opacité et position aléatoires
-            let size = Math.random() * 20 + 10; // Taille entre 10 et 30px
-            let opacity = Math.random() * 0.7 + 0.3; // Opacité entre 0.3 et 1
-            let x = Math.random() * 100; // Position x aléatoire (en pourcentage)
-            let y = Math.random() * 100; // Position y aléatoire (en pourcentage)
-            let endX = x + (Math.random() * 50 - 25); // Déplacement aléatoire sur l'axe X
-            let endY = y + (Math.random() * 50 - 25); // Déplacement aléatoire sur l'axe Y
-            let duration = Math.random() * 15 + 10; // Durée aléatoire entre 10 et 25s
-
-            // Application des styles
-            particle.style.cssText = `
-                position: absolute;
-                top: ${y}%;
-                left: ${x}%;
-                font-size: ${size}px;
-                color: white;
-                opacity: ${opacity};
-                transform: translate(-50%, -50%);
-                animation: particle-animation ${duration}s linear infinite,
-                        fade-out ${duration}s linear forwards;
-                --endX: ${endX}%;
-                --endY: ${endY}%;
-                --duration: ${duration}s;
-            `;
-
-            particleContainer.appendChild(particle);
-
-            // Supprimer la particule après l'animation
-            setTimeout(() => {
-                particle.remove();
-            }, duration * 1000); // Durée max de l'animation
-        }
-
-        // Générer des particules à intervalles réguliers
-        setInterval(() => {
-            createParticle();
-        }, 500); // Une particule toutes les 500ms
-
-                        
-      
-      </script>
-      <script>
-        document.addEventListener("DOMContentLoaded", () => {
-            const welcomeScreen = document.getElementById("welcome-screen");
-            const mainContent = document.getElementById("main-content");
-
-            // Vérifie si l'utilisateur a déjà vu l'animation lors de cette session
-            const hasSeenWelcome = sessionStorage.getItem("hasSeenWelcome");
-
-            if (!hasSeenWelcome) {
-                // Affiche l'animation d'accueil
-                welcomeScreen.style.display = "flex";
-                setTimeout(() => {
-                    welcomeScreen.style.display = "none";
-                    mainContent.style.display = "block";
-                    // Marque que l'utilisateur a vu l'animation pour cette session
-                    sessionStorage.setItem("hasSeenWelcome", "true");
-                }, 5000); // Temps total de l'animation
-            } else {
-                // Passe directement au contenu principal
-                welcomeScreen.style.display = "none";
-                mainContent.style.display = "block";
-            }
-        });
-
-
-      </script>
+    <section class="users" hidden aria-labelledby="users-title">
+      <h2 class="users__title" id="users-title">Who is using this portfolio?</h2>
+      <div class="users__list" role="tablist" aria-labelledby="users-title">
+        <button class="user" type="button" role="tab" aria-selected="false" aria-controls="user-panel" tabindex="-1"
+                data-desc="Create your own profile." data-action="Create a profile" data-href="https://youtu.be/dQw4w9WgXcQ" data-external>
+          <img src="assets/img/ui/new-user.svg" alt="" width="180" height="180">Add a user</button>
+        <button class="user" type="button" role="tab" aria-selected="false" aria-controls="user-panel" tabindex="-1" data-default
+                data-desc="Engineering student at ENSEEIHT and apprentice at oXya." data-action="Enter" data-href="intro.html">
+          <img src="assets/img/ui/avatar.webp" alt="" width="180" height="180">Bastien Labeste</button>
+        <button class="user" type="button" role="tab" aria-selected="false" aria-controls="user-panel" tabindex="-1"
+                data-desc="See who made this portfolio." data-action="Open the credits" data-href="credits.html">
+          <img src="assets/img/ui/credits.svg" alt="" width="180" height="180">Credits</button>
+      </div>
+      <div id="user-panel" role="tabpanel">
+        <p class="users__desc" aria-live="polite"></p>
+        <a class="btn btn--play users__action" href="intro.html">Enter</a>
+      </div>
+      <p class="users__hint">Use the arrow keys or tap a profile</p>
+    </section>
+  </main>
+  <p class="reveal-line" aria-hidden="true">Who is Bastien Labeste?</p>
+  <script src="assets/js/boot.js" defer></script>
 </body>
 </html>

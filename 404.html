@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Page not found | Bastien Labeste</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:,">
+  <meta name="theme-color" content="#050a1f">
+  <script>
+    /* Pages moved during the 2026 redesign: send old links to their new address. */
+    (function () {
+      var map = {"welcome.html": "index.html", "index.html": "index.html", "qui-suis-je2.html": "intro.html", "qui-suis-je.html": "profile.html", "career-path.html": "career-path.html", "civic-engagement.html": "civic-engagement.html", "international-mobility.html": "mobility.html", "mes_passions.html": "passions.html", "sport.html": "passions/sport.html", "jeux-videos.html": "passions/video-games.html", "webtoons.html": "passions/webtoons.html", "page2.html": "projects.html", "projets-com.html": "projects/telecom.html", "projets-informatique.html": "projects/computer-science.html", "projets-cyber.html": "projects/cyber.html", "projets-orga.html": "projects/communication.html", "competence1.html": "projects/sports-games-website.html", "competence2.html": "projects/dice-game.html", "competence3.html": "projects/nuxe-video.html", "competence4.html": "projects/checklist-thales.html", "competence5.html": "projects/pentest.html", "competence6.html": "projects/elevator-speech.html", "competence7.html": "projects/coaxial-cable.html", "tracecord.html": "projects/tracecord.html", "gns3.html": "projects/secure-network.html", "packettracer.html": "projects/packet-tracer.html", "gstreamer.html": "projects/gstreamer.html", "transmission%20tv.html": "projects/tv-transmission.html", "transmission tv.html": "projects/tv-transmission.html", "livret.html": "projects/welcome-booklet.html", "playstation-lancement.html": "index.html", "credits.html": "credits.html"};
+      var parts = location.pathname.split("/");
+      var file = decodeURIComponent(parts.pop() || "").toLowerCase();
+      var target = map[file] || map[encodeURIComponent(file)];
+      if (!target) return;
+      // Old pages all lived at the site root, so the target sits in the same folder.
+      var dest = parts.join("/") + "/" + target;
+      // Loop guard: if we were just sent here and this page is missing too, stop.
+      try {
+        if (sessionStorage.getItem("redirected-to") === location.pathname) { sessionStorage.removeItem("redirected-to"); return; }
+        sessionStorage.setItem("redirected-to", dest);
+      } catch (e) {
+        if (/[?&]moved/.test(location.search)) return;
+        dest += "?moved";
+      }
+      location.replace(dest + location.hash);
+    })();
+  </script>
+  <style>
+    html, body { margin: 0; height: 100%; }
+    body { display: grid; place-items: center; padding: 24px; box-sizing: border-box; background: radial-gradient(90% 70% at 50% 30%, #0f2257, #050a1f 70%); color: #fff; font: 400 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; text-align: center; }
+    main { max-width: 34rem; }
+    .code { display: inline-block; padding: 4px 12px; border-radius: 999px; background: rgba(255,255,255,.12); font-size: 14px; letter-spacing: .04em; }
+    h1 { font-size: clamp(32px, 6vw, 52px); line-height: 1.05; margin: 18px 0 12px; font-weight: 600; }
+    p { color: rgba(255,255,255,.76); margin: 0 0 28px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: rgba(255,255,255,.14); color: #fff; text-decoration: none; font-weight: 500; }
+    a.primary, a:hover, a:focus-visible { background: #fff; color: #060914; }
+    a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="code">Error CE-404</span>
+    <h1>This page isn’t installed</h1>
+    <p>The address may be mistyped, or the page moved when the portfolio was redesigned. The home screen has every section.</p>
+    <div class="actions">
+      <a class="primary" id="home" href="home.html">Go to the home screen</a>
+      <a id="start" href="index.html">Start screen</a>
+    </div>
+  </main>
+  <script>
+    // Make the buttons work from any folder depth on GitHub Pages project sites.
+    (function () {
+      var seg = location.pathname.split("/").filter(Boolean);
+      var base = /github\.io$/.test(location.hostname) && seg.length ? "/" + seg[0] + "/" : "/";
+      document.getElementById("home").href = base + "home.html";
+      document.getElementById("start").href = base + "index.html";
+    })();
+  </script>
+</body>
+</html>
